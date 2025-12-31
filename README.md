@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently in 2nd year of college<br>👯 I’m looking to collaborate on machine learing projects<br>🤝 I’m looking for help with my projects<br>🌱 I’m learing dsa and focusing on AI/ML projects
+🔭 I’m currently in 2nd year of college<br>
 
 
 ## 🌐 Socials:
